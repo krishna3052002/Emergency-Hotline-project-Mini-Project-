@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emergency Service Directory</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .tag-badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- Top Nav -->
+  <nav class="bg-white border-b border-gray-200 lg:px-24 sm:px-6 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <!-- Emergency logo -->
+      <div class=""><img class="h-8 w-auto" src="assets/logo.png" alt=""></div>
+      <div class="leading-tight">
+        <div class="text-sm font-bold text-gray-800">Emergency</div>
+        <div class="text-xs text-gray-500">Service</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <div class="flex items-center gap-1 text-gray-500 text-sm  px-5 py-1 rounded-2xl bg-green-200">
+        <span id="fvrt-count">0</span>
+        <span class="text-red-500">❤</span>
+      </div>
+      <div class="flex items-center gap-1 text-gray-500 text-sm px-5 py-1 rounded-2xl bg-green-200">
+        <span id="coins">1000</span>
+        <span class="text-yellow-400">🪙</span>
+      </div>
+      <button class="bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-4 py-1.5 rounded-full"><span id="copy-cnt">2</span>
+        Copy</button>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <div class="bg-gradient-to-r from-green-950 via-green-800 to-green-950 text-white text-center py-8 px-4">
+    <div class="flex justify-center mb-3">
+      <img class="h-20" src="assets/logo.png" alt="">
+    </div>
+    <h1 class="text-2xl font-bold tracking-wide">Emergency Service Directory</h1>
+    <p class="text-xs text-gray-300 mt-1">Government Emergency Services at Your Fingertip — A Project by Government of
+      the People's Republic of Bangladesh</p>
+  </div>
+
+  <!-- Main Content -->
+  <div class="max-w-5xl mx-auto px-4 py-6 flex gap-5">
+
+    <!-- Cards Grid -->
+    <div class="flex-1">
+      <div class="grid grid-cols-3 gap-4">
+
+        <!-- Card: National Emergency Number -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card ">
+          <button class=" fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg ">♡</button>
+          <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mb-2 text-lg">🚨</div>
+          <div class="text-sm font-semibold text-gray-800">National Emergency Number</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">National Emergency service</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">999</div>
+          <span class="tag-badge bg-gray-100 text-gray-500 mb-3 block w-fit">All</span>
+          <div class="flex gap-2 mt-2">
+            <button class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋 Copy</button>
+            <button class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞 Call</button>
+          </div>
+        </div>
+
+        <!-- <div class="p-4 bg-white rounded-xl">
+          <div class="flex justify-between items-center">
+            <div class="bg-slate-300 rounded-full p-1"><img class="h-7 w-7" src="assets/police.png" alt=""></div>
+            <span class="text-red-500">❤</span>
+          </div>
+          <div>
+            <h1 class="text-sm font-bold mt-2">Police Helpline Number</h1>
+            <p class="text-sm text-gray-400 mb-3">Police</p>
+          </div>
+          <div>
+            <h1 class="text-3xl font-bold">999</h1>
+            <p class="text-sm bg-blue-100 w-16 px-3 rounded-2xl text-blue-500 mt-1 mb-3 ">Police</p>
+          </div>
+          <div class="flex justify-around gap-3">
+            <button
+              class="flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div> -->
+
+        <!-- Card: Police Helpline Number -->
+        <div  class=" bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class=" fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mb-2 text-lg">👮</div>
+          <div class="text-sm font-semibold text-gray-800">Police Helpline Number</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Police</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">999</div>
+          <span class="tag-badge bg-blue-100 text-blue-500 mb-3 block w-fit">Police</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Fire Service Number -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class=" fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mb-2 text-lg">🚒</div>
+          <div class="text-sm font-semibold text-gray-800">Fire Service Number</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Fire Service</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">999</div>
+          <span class="tag-badge bg-red-100 text-red-500 mb-3 block w-fit">Fire</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Ambulance Service -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class=" fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mb-2 text-lg">🚑</div>
+          <div class="text-sm font-semibold text-gray-800">Ambulance Service</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Ambulance</div>
+          <div class="text-2xl font-bold text-gray-900 mb-2 phn-number">1994-999999</div>
+          <span class="tag-badge bg-red-100 text-red-500 mb-3 block w-fit">Health</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Women & Child Helpline -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class=" fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-pink-100 rounded-full flex items-center justify-center mb-2 text-lg">👩‍👧</div>
+          <div class="text-sm font-semibold text-gray-800">Women & Child Helpline</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Women & Child Helpline</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">109</div>
+          <span class="tag-badge bg-pink-100 text-pink-500 mb-3 block w-fit">Help</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Anti-Corruption Helpline -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class="fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mb-2 text-lg">🚨</div>
+          <div class="text-sm font-semibold text-gray-800">Anti-Corruption Helpline</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Anti-Corruption</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">106</div>
+          <span class="tag-badge bg-gray-100 text-gray-500 mb-3 block w-fit">Govt.</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Electricity Helpline -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class="fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-yellow-100 rounded-full flex items-center justify-center mb-2 text-lg">⚡</div>
+          <div class="text-sm font-semibold text-gray-800">Electricity Helpline</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Electricity Outage</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">16216</div>
+          <span class="tag-badge bg-yellow-100 text-yellow-600 mb-3 block w-fit">Electricity</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Brac Helpline -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class="fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400 text-lg">♡</button>
+          <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center mb-2 text-lg">🏢</div>
+          <div class="text-sm font-semibold text-gray-800">Brac Helpline</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Brac</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">16445</div>
+          <span class="tag-badge bg-orange-100 text-orange-500 mb-3 block w-fit">NGO</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class=" call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+        <!-- Card: Bangladesh Railway Helpline -->
+        <div class="bg-white rounded-xl shadow-sm p-4 relative card">
+          <button class="fvrt absolute top-3 right-3 text-gray-300 hover:text-red-400">♡</button>
+          <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mb-2 text-lg">🚂</div>
+          <div class="text-sm font-semibold text-gray-800">Bangladesh Railway Helpline</div>
+          <div class="text-xs text-gray-400 mb-2 service-name">Bangladesh Railway</div>
+          <div class="text-3xl font-bold text-gray-900 mb-2 phn-number">163</div>
+          <span class="tag-badge bg-blue-100 text-blue-500 mb-3 block w-fit">Travel</span>
+          <div class="flex gap-2 mt-2">
+            <button
+              class="copy-btn flex-1 border border-gray-300 text-gray-600 text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📋
+              Copy</button>
+            <button
+              class="call-btn flex-1 bg-green-600 text-white text-xs font-medium py-1.5 rounded-lg flex items-center justify-center gap-1">📞
+              Call</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Call History Sidebar -->
+    <div class="w-56 shrink-0">
+      <div class="bg-white rounded-xl shadow-sm p-4">
+        <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center gap-1 text-sm font-semibold text-gray-700">
+            <span>🕐</span> Call History
+          </div>
+          <button
+            class="bg-green-600 hover:bg-green-700 text-white text-xs font-semibold px-3 py-1 rounded-full " id="clear-btn">Clear</button>
+        </div>
+        <div class="space-y-3" id="call-history">
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+<script src="scripts/callhistory.js"></script>
+  <script src="scripts/scripts.js"></script>
+  <script src="utilities/utilities.js"></script>
+
+</body>
+
+</html>
